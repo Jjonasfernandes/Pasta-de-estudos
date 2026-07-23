@@ -4,7 +4,7 @@
 
 Este repositório reúne os exercícios, desafios e implementações que desenvolvo durante minha jornada de aprendizado em Ciência da Computação. Mais do que registrar soluções, ele documenta minha evolução em lógica de programação, algoritmos, estruturas de dados e resolução de problemas — competências que sustentam áreas como Engenharia de Dados, Ciência de Dados, Inteligência Artificial, Visão Computacional e Agentes de IA.
 
-## 🚀 Tecnologias
+## Tecnologias
 
 <p align="left">
 
@@ -29,7 +29,7 @@ Este repositório reúne os exercícios, desafios e implementações que desenvo
 | 💼 `lista-de-exercicios-pra-entrevista-de-emprego` | Desafios comuns em processos seletivos para desenvolvimento de software e entrevistas técnicas.                                                                                                                        |
 
 
-## 📖 Fontes de estudo
+## Fontes de estudo
 
 Grande parte dos desafios foi retirada de plataformas reconhecidas pela comunidade, como:
 
@@ -57,13 +57,12 @@ Mais importante do que resolver centenas de exercícios é **entender o raciocí
 
 Se você chegou até este repositório para conhecer meu trabalho ou buscar inspiração para seus estudos, seja muito bem-vindo! Fique à vontade para explorar os códigos, comparar soluções, propor melhorias ou compartilhar novas abordagens. Afinal, aprender é um processo contínuo, e compartilhar conhecimento é uma das melhores formas de evoluir como desenvolvedor.
 
-## 📈 Meu progresso
+## Meu progresso
 
 À medida que novos exercícios forem sendo resolvidos, este repositório continuará crescendo.
 
 Cada commit representa mais um passo na minha evolução como desenvolvedor.
 
 
-## 📄 Licença
-
-Este projeto está licenciado sob a licença MIT.
+## 📄 Licença 
+Não tem! Fique à vontade para conhecer mais sobre minha jornada de aprendizado! Copie, repita, corrija... enfim, apenas  "KEEP LEARNING!"

@@ -25,15 +25,15 @@ Por padrão, a função `input()` em Python lê qualquer dado fornecido pelo usu
 O fluxo de decisão avalia a entrada na seguinte ordem de prioridade:
 
 [ Entrada do Usuário ]
-                │
-                ▼                
-É 'true' ou 'false'? (Ignora maiúsculas/espaços)
+        │
+        ▼                
+1. É 'true' ou 'false'? (Ignora maiúsculas/espaços)    
 ├── SIM ──> Tipo: BOOLEANO
 └── NÃO ──> 2. É formado apenas por dígitos (ou '-' seguido de dígitos)?
-├── SIM ──> Tipo: INTEIRO
-└── NÃO ──> 3. Possui apenas 1 ponto e o restante é numérico?
-├── SIM ──> Tipo: FLOAT
-└── NÃO ──> Tipo: TEXTO
+    ├── SIM ──> Tipo: INTEIRO
+    └── NÃO ──> 3. Possui apenas 1 ponto e o restante é numérico?
+        ├── SIM ──> Tipo: FLOAT
+        └── NÃO ──> Tipo: TEXTO
 
 💻 Conceitos Aplicados
 * Módulo nativo os para integração com o sistema operacional.

@@ -2,7 +2,7 @@
 
 > *"Uma linguagem poderosa é ainda mais valiosa quando seus fundamentos são bem compreendidos."*
 
-## 📖 Sobre esta pasta
+## Sobre esta pasta
 
 Esta pasta reúne os exercícios que desenvolvo durante meus estudos da linguagem **Python**. O objetivo não é apenas aprender a sintaxe, mas construir uma base sólida de programação que possa ser aplicada em diferentes áreas da computação.
 
@@ -12,7 +12,7 @@ Mais do que encontrar uma solução que funcione, procuro compreender o raciocí
 
 ---
 
-# 🎯 Objetivos
+# Objetivos
 
 * Consolidar os fundamentos da linguagem Python.
 * Desenvolver lógica de programação e resolução de problemas.
@@ -23,7 +23,7 @@ Mais do que encontrar uma solução que funcione, procuro compreender o raciocí
 
 ---
 
-# 📚 Conteúdos estudados
+# Conteúdos estudados
 
 Ao longo desta pasta, os exercícios abordarão temas como:
 
@@ -90,13 +90,13 @@ Ao longo desta pasta, os exercícios abordarão temas como:
 
 ---
 
-# 📂 Organização
+# Organização
 
 Os exercícios estão organizados por tema ou nível de dificuldade. Sempre que possível, cada solução contém comentários e explicações para facilitar futuras revisões e reforçar o aprendizado.
 
 ---
 
-# 📖 Fontes de estudo
+# Fontes de estudo
 
 Os desafios desta pasta são baseados, principalmente, em conteúdos de plataformas reconhecidas pela comunidade, como:
 
@@ -111,7 +111,7 @@ Os desafios desta pasta são baseados, principalmente, em conteúdos de platafor
 
 ---
 
-# 🚀 Próximos passos
+# Próximos passos
 
 Após consolidar os fundamentos da linguagem, pretendo aplicar esse conhecimento em projetos envolvendo:
 
